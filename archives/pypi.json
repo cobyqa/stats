@@ -7765,6 +7765,11 @@
         "downloads": 44
     },
     {
+        "category": "with_mirrors",
+        "date": "2026-12-29",
+        "downloads": 18
+    },
+    {
         "category": "without_mirrors",
         "date": "2022-07-14",
         "downloads": 1
@@ -14648,5 +14653,10 @@
         "category": "without_mirrors",
         "date": "2026-12-28",
         "downloads": 10
+    },
+    {
+        "category": "without_mirrors",
+        "date": "2026-12-29",
+        "downloads": 14
     }
 ]
